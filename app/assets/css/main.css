@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+	--color-slate-750: color-mix(
+		in oklab,
+		var(--color-slate-700),
+		var(--color-slate-800)
+	);
+	--color-theme-blue: oklch(0.2757 0.1281 262.07);
+	--color-theme-cornflower: oklch(0.6858 0.1613 264.85);
+}
+
+body {
+	font-family: Inter, var(--default-font-family);
+	background-color: var(--color-theme-blue);
+	color: white;
+}
+
+@utility h-navscreen {
+	height: calc(100vh - 56px);
+}
+
+@utility input {
+    @apply bg-slate-800 border-slate-700 border rounded px-2 py-1;
+}
