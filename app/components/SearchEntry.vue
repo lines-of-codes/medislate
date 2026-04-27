@@ -10,7 +10,7 @@ const matchedAlts = computed(() => Object.values(props.entry.alternatives).flat(
 </script>
 
 <template>
-    <a class="even:border-t even:border-slate-600 py-2 px-4 hover:bg-slate-700 rounded transition cursor-pointer"
+    <NuxtLinkLocale class="even:border-y even:border-slate-600 py-2 px-4 hover:bg-slate-700 rounded transition cursor-pointer"
         :href="$props.url">
         <div>
             <span class="font-bold" v-html="$props.entry.title"></span>
@@ -19,5 +19,5 @@ const matchedAlts = computed(() => Object.values(props.entry.alternatives).flat(
             </span>
         </div>
         <p v-html="$props.entry.description"></p>
-    </a>
+    </NuxtLinkLocale>
 </template>

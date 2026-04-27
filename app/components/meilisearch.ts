@@ -1,5 +1,6 @@
 export interface PlainSearchEntry {
 	id: number;
+    slug: string;
 	title: string;
 	description: string;
 	alternatives: Record<string, string[]>;

@@ -1,0 +1,20 @@
+{
+    "signIn": "เข้าสู่ระบบ",
+    "signUp": "ลงทะเบียน",
+    "searchPlaceholder": "ค้นหา...",
+    "email": "อีเมล",
+    "password": "รหัสผ่าน",
+    "fullName": "ชื่อจริง (อังกฤษ)",
+    "haveAccount": "มีบัญชีอยู่แล้วงั้นหรือ",
+    "signInHere": "เข้าสู่ระบบที่นี่",
+    "dontHaveAccount": "ยังไม่มีบัญชีงั้นหรือ",
+    "signUpHere": "ลงทะเบียนที่นี่",
+    "gender": "เพศ",
+    "male": "ชาย",
+    "female": "หญิง",
+    "birthGender": "เพศโดยกำเนิด",
+    "dateOfBirth": "วันเกิด",
+    "nationality": "เชื้อชาติ",
+    "categories": "หมวดหมู่",
+    "brandNames": "ชื่อทางการค้า"
+}

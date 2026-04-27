@@ -4,7 +4,8 @@ import "bootstrap-icons/font/bootstrap-icons.min.css";
 
 <template>
     <NavBar />
-    <div class="mt-14">
+    <div class="mt-14 flex flex-col">
         <slot />
     </div>
+    <Footer />
 </template>

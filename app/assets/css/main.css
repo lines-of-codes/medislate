@@ -23,3 +23,7 @@ body {
 @utility input {
     @apply bg-slate-800 border-slate-700 border rounded px-2 py-1;
 }
+
+@utility link {
+    @apply underline hover:text-blue-300 transition-colors;
+}

@@ -1,0 +1,20 @@
+{
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "searchPlaceholder": "Search...",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full Name (English)",
+    "haveAccount": "Already have an account?",
+    "signInHere": "Sign in here.",
+    "dontHaveAccount": "Don't have an account yet?",
+    "signUpHere": "Sign up here.",
+    "gender": "Gender",
+    "male": "Male",
+    "female": "Female",
+    "birthGender": "Gender assigned at birth",
+    "dateOfBirth": "Date of birth",
+    "nationality": "Nationality",
+    "categories": "Categories",
+    "brandNames": "Brand Names"
+}
