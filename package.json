@@ -11,20 +11,20 @@
   },
   "dependencies": {
     "@nuxtjs/i18n": "10.3.0",
-    "@tailwindcss/vite": "^4.2.4",
+    "@tailwindcss/vite": "^4.3.0",
     "bootstrap-icons": "^1.13.1",
     "drizzle-orm": "1.0.0-beta.22",
-    "nuxt": "^4.4.2",
-    "pg": "^8.20.0",
-    "tailwindcss": "^4.2.4",
-    "vue": "^3.5.33",
-    "vue-router": "^5.0.6"
+    "nuxt": "^4.4.6",
+    "pg": "^8.21.0",
+    "tailwindcss": "^4.3.0",
+    "vue": "^3.5.34",
+    "vue-router": "^5.0.7"
   },
   "devDependencies": {
-    "@types/node": "^25.6.0",
+    "@types/node": "^25.9.1",
     "@types/pg": "^8.20.0",
     "dotenv": "^17.4.2",
     "drizzle-kit": "1.0.0-beta.23",
-    "tsx": "^4.21.0"
+    "tsx": "^4.22.3"
   }
 }
